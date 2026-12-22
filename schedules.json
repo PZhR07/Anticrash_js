@@ -1,0 +1,14 @@
+{
+  "daily-report": {
+    "task": "dailyReport",
+    "cron": "0 6 * * *",
+    "input": {},
+    "enabled": true
+  },
+  "publication-review": {
+    "task": "publicationReview",
+    "cron": "*/5 * * * *",
+    "input": {},
+    "enabled": true
+  }
+}

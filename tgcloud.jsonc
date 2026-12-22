@@ -1,0 +1,12 @@
+{
+  "schedules": {
+    "publication-review": {
+      "task": "publicationReview",
+      "cron": "*/5 * * * *"
+    },
+    "daily-report": {
+      "task": "dailyReport",
+      "cron": "0 6 * * *"
+    }
+  }
+}

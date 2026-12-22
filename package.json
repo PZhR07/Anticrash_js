@@ -1,0 +1,17 @@
+{
+  "name": "anticrash-telegram-serverless",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "db:export": "node tools/export-sqlite.js",
+    "db:prepare": "node tools/prepare-import.js",
+    "db:import": "node tools/import-batches.js",
+    "status": "tgcloud status",
+    "push": "tgcloud push",
+    "migrate": "tgcloud migrate"
+  },
+  "devDependencies": {
+    "@tgcloud/cli": "^0.3.0"
+  }
+}
