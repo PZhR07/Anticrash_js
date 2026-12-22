@@ -59,6 +59,22 @@ All conversational state is stored in the cloud database, not in memory or on a
 local filesystem. Database schema changes still require the separate
 `tgcloud migrate` step.
 
+## Database backup
+
+After deploying this package, create a Telegram document containing a snapshot
+of every application table:
+
+```powershell
+npm.cmd run run -- tasks/exportDatabase '{ adminChatId: 123456789 }'
+```
+
+Use an enabled admin chat ID or a chat configured with `reviewChatId`. The task
+sends a JSON file such as `anticrash-backup-2026-12-22T15-42-40Z.json` to that
+chat. The file includes users, messages, reports, settings, bans, administrators,
+audit logs, broadcasts, and broadcast deliveries. The export is intended for
+inspection and offline backup; it is not an SQL database and must not be sent to
+public channels.
+
 ## Existing SQL Server data
 
 This deployment starts with a new cloud database. It does not automatically
