@@ -11,12 +11,12 @@ linked bot, so do not link this project to a production bot until the preview
 and migration have been reviewed.
 
 ```sh
-npm ci
-npm test
-npm run login
-npm run status
-npm run deploy
-npm run migrate
+npm.cmd ci
+npm.cmd test
+npm.cmd run login
+npm.cmd run status
+npm.cmd run deploy
+npm.cmd run migrate
 ```
 
 The bot must be an administrator of its destination group/channel and must
@@ -24,8 +24,8 @@ have permission to post. Configure the destination and register an administrator
 using the authenticated CLI after deployment:
 
 ```sh
-npx tgcloud run tasks/setSettings '{ groupId: -1001234567890 }'
-npx tgcloud run tasks/bootstrapAdmin '{ userId: 123456789 }'
+npm.cmd run run -- tasks/setSettings '{ groupId: -1001234567890 }'
+npm.cmd run run -- tasks/bootstrapAdmin '{ userId: 123456789 }'
 ```
 
 Only a project owner using the linked CLI should run `bootstrapAdmin`. The bot
