@@ -1,0 +1,17 @@
+{
+  "name": "anticrash-serverless",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test",
+    "login": "tgcloud login",
+    "status": "tgcloud status",
+    "push": "tgcloud push",
+    "deploy": "tgcloud push",
+    "migrate": "tgcloud migrate",
+    "run": "tgcloud run"
+  },
+  "devDependencies": {
+    "@tgcloud/cli": "^0.3.0"
+  }
+}
